@@ -1,6 +1,6 @@
-# Austrik Blog (Astro + Supabase + Netlify)
+# statesideeconomy Blog (Astro + Supabase + Netlify)
 
-Demo: https://austrik.netlify.app/
+Demo: [https://statesideeconomy.netlify.app/]
 
 ## Deploy to Netlify
 
