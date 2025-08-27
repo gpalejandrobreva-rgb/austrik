@@ -24,7 +24,7 @@ Ventajas de la integración en Netlify:
 Pasos para conectar tu sitio en Netlify con Supabase:
 1. Entra en Netlify → Team → Extensions.
 2. Busca “Supabase” y pulsa Install.
-3. Desde tu lista de Sites, abre tu sitio (por ej. `austrik.netlify.app`).
+3. Desde tu lista de Sites, abre tu sitio (por ej. `statesideeconomy.netlify.app`).
 4. Ve a Project configuration → General → Supabase.
 5. Pulsa “Connect” y autoriza con tu cuenta de Supabase.
 6. Elige tu proyecto de Supabase y framework/prefijo adecuado.
